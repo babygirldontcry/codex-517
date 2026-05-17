@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>岚庭小馆 | 当季料理与城市晚餐</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="岚庭小馆首页">
+        <span class="brand-mark">岚</span>
+        <span>岚庭小馆</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#menu">菜单</a>
+        <a href="#space">环境</a>
+        <a href="#visit">到店</a>
+      </nav>
+      <a class="header-action" href="#booking">预订</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="餐馆介绍">
+        <div class="hero-media" role="img" aria-label="厨师摆盘的当季餐品"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Shanghai Seasonal Kitchen</p>
+          <h1>岚庭小馆</h1>
+          <p class="hero-copy">
+            用炭火、时蔬和手工酱汁做一顿慢下来的晚餐。开放式厨房、自然酒单、适合两人约会也适合朋友聚餐。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">预订今晚</a>
+            <a class="button secondary" href="#menu">查看菜单</a>
+          </div>
+        </div>
+        <aside class="service-panel" aria-label="餐厅服务信息">
+          <span>今日供应</span>
+          <strong>17:30 - 22:30</strong>
+          <p>静安区梧桐路 58 号 · 人均 ¥180</p>
+        </aside>
+      </section>
+
+      <section class="intro-band" aria-label="餐厅特色">
+        <div>
+          <span class="stat">36h</span>
+          <p>低温熟成牛肋</p>
+        </div>
+        <div>
+          <span class="stat">12</span>
+          <p>款杯卖自然酒</p>
+        </div>
+        <div>
+          <span class="stat">8</span>
+          <p>人以内私享长桌</p>
+        </div>
+      </section>
+
+      <section class="section-grid" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Signature Plates</p>
+          <h2>今晚值得点的几道菜</h2>
+        </div>
+        <div class="menu-list">
+          <article class="dish-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=82" alt="炭烤牛肋排" />
+            <div>
+              <span>¥168</span>
+              <h3>炭烤牛肋排</h3>
+              <p>黑蒜汁、烤小胡萝卜、烟熏海盐。</p>
+            </div>
+          </article>
+          <article class="dish-card">
+            <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=900&q=82" alt="柚香海鲜沙拉" />
+            <div>
+              <span>¥88</span>
+              <h3>柚香海鲜沙拉</h3>
+              <p>鲜虾、章鱼、芝麻叶与青柚油醋。</p>
+            </div>
+          </article>
+          <article class="dish-card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=900&q=82" alt="当季甜点拼盘" />
+            <div>
+              <span>¥58</span>
+              <h3>焦糖无花果布丁</h3>
+              <p>马斯卡彭、烤坚果、少量海盐焦糖。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience" id="space">
+        <div class="experience-copy">
+          <p class="eyebrow">Dining Room</p>
+          <h2>暖光、木桌和能闻到香气的开放厨房</h2>
+          <p>
+            我们把座位留得宽一点，让谈话有余地。吧台能看见厨师收汁和摆盘，窗边座位适合慢慢喝完第二杯。
+          </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=82" alt="温暖灯光下的餐厅室内空间" />
+      </section>
+
+      <section class="visit-booking" id="visit">
+        <div class="visit-info">
+          <p class="eyebrow">Visit Us</p>
+          <h2>今晚留一张桌</h2>
+          <dl>
+            <div>
+              <dt>地址</dt>
+              <dd>上海市静安区梧桐路 58 号 1F</dd>
+            </div>
+            <div>
+              <dt>营业</dt>
+              <dd>周二至周日 17:30 - 22:30</dd>
+            </div>
+            <div>
+              <dt>电话</dt>
+              <dd>021-6248-0917</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="booking-form" id="booking" aria-label="预订餐位">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="您的称呼" required />
+          </label>
+          <label>
+            日期
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            人数
+            <select name="guests" required>
+              <option value="2">2 位</option>
+              <option value="3">3 位</option>
+              <option value="4">4 位</option>
+              <option value="6">6 位</option>
+              <option value="8">8 位</option>
+            </select>
+          </label>
+          <label>
+            联系方式
+            <input type="tel" name="phone" placeholder="手机号" required />
+          </label>
+          <button class="button primary" type="submit">提交预订</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>岚庭小馆</span>
+      <span>当季料理 · 自然酒 · 城市晚餐</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
